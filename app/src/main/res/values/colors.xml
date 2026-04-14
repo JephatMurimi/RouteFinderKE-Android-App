@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Basic colors - THESE WERE MISSING -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- Default project colors -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+    <!-- RouteFinderKE custom colors -->
+    <color name="primary">#FF6B35</color>          <!-- Vibrant Orange -->
+    <color name="primary_dark">#E54B1E</color>      <!-- Darker Orange -->
+    <color name="primary_light">#FF8C5A</color>     <!-- Light Orange -->
+    <color name="accent">#2EC4B6</color>            <!-- Turquoise -->
+    <color name="secondary">#011627</color>         <!-- Dark Navy -->
+    <color name="background">#F7F9FC</color>        <!-- Light Gray-Blue -->
+    <color name="surface">#FFFFFF</color>           <!-- White -->
+    <color name="text_primary">#011627</color>      <!-- Dark Navy -->
+    <color name="text_secondary">#707B81</color>    <!-- Gray -->
+    <color name="success">#2EC4B6</color>           <!-- Turquoise -->
+    <color name="warning">#FF9F1C</color>           <!-- Yellow-Orange -->
+</resources>

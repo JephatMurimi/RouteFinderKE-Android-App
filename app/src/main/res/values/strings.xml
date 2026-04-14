@@ -1,0 +1,25 @@
+<resources>
+    <!-- App name -->
+    <string name="app_name">RouteFinderKE</string>
+
+    <!-- Search -->
+    <string name="search_hint">Search routes...</string>
+
+    <!-- Welcome banner -->
+    <string name="bus_icon_desc">Bus icon</string>
+    <string name="welcome_title">Welcome to RouteFinderKE</string>
+    <string name="welcome_subtitle">Find your way around Nairobi</string>
+    <string name="arrow_desc">Navigate</string>
+
+    <!-- Stats labels -->
+    <string name="routes_label">Routes</string>
+    <string name="stops_label">Stops</string>
+    <string name="fare_range_label">Fare Range</string>
+
+    <!-- Stats values -->
+    <string name="stats_routes_count">5</string>
+    <string name="stats_stops_count">15</string>
+    <string name="stats_fare_range">KSh 40-120</string>
+    <!-- Add these to your existing strings.xml -->
+    <string name="location_desc">Location</string>
+</resources>
